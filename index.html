@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasel Beauty | Glow Everywhere</title>
+    <link rel="stylesheet" href="style/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar" id="mainNavbar">
+    <div class="nav-logo">RASEL <span>BEAUTY</span></div>
+    <div class="burger" id="burger">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+    <ul class="nav-links">
+        <li><a href="#intro">About</a></li>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#social">Social</a></li>
+    </ul>
+    <button class="nav-btn">Shop Now</button>
+</nav>
+
+<section class="hero-only-image"></section>
+
+<section id="intro" class="intro-section">
+    <div class="container">
+        <span class="eyebrow">RASEL BEAUTY ORIGINAL</span>
+        <h1>Shine Every Moment</h1>
+        <p class="tagline">The ultimate illuminated mirror gloss for a perfect look, even in the dark. Experience the glow everywhere you go.</p>
+        <button class="btn-discover">Discover The Collection</button>
+    </div>
+</section>
+
+<section id="mission" class="section">
+    <div class="container">
+        <h2 class="section-title">Mission & Vision</h2>
+        <div class="grid-2">
+            <div class="glass-card">
+                <h3>Mission</h3>
+                <p>To enrich everyday beauty routines with innovative and elegant, mirror-enhanced products.</p>
+            </div>
+            <div class="glass-card">
+                <h3>Vision</h3>
+                <p>To become a globally recognized beauty brand that merges technology with cosmetics.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="product" class="product-showcase">
+    <div class="product-wrap">
+        <div class="product-visual-grid">
+            <div class="product-box main-prod">
+                <img src="/style/img/product1.jpeg" alt="Rasel LED Gloss Main">
+            </div>
+            <div class="product-box side-prod">
+                <img src="/style/img/product2.jpeg" alt="Rasel LED Gloss Detail">
+            </div>
+            <div class="glow-bg"></div> </div>
+
+        <div class="product-details">
+            <h2 class="title-gold">Mirror LED Gloss</h2>
+            <p>Take your light with you. The perfect fusion of shine and precision technology designed for the modern woman.</p>
+            <ul class="check-list">
+                <li><span>✨</span> Built-in Smart LED Light</li>
+                <li><span>✨</span> High-Definition Cap Mirror</li>
+                <li><span>✨</span> Glow Mirror Technology</li>
+                <li><span>✨</span> Long-lasting Radiant Shine</li>
+            </ul>
+            <button class="btn-buy">Add to Bag</button>
+        </div>
+    </div>
+</section>
+<section id="social" class="social-section">
+  <div class="container social-grid">
+
+    <!-- IMAGE -->
+
+
+    <!-- CONTENT -->
+    <div class="social-content">
+      <span class="eyebrow">SOCIAL MEDIA</span>
+      <h2>Follow Our Glow</h2>
+      <p>
+        Explore real beauty moments, product launches and glowing inspiration
+        from Rasel Beauty on Instagram.
+      </p>
+
+      <a 
+        href="https://www.instagram.com/rase.lbeauty?igsh=MXZldG9hdmhtbm5idg==" 
+        target="_blank"
+        class="ig-btn">
+        Visit @rase.lbeauty
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<script>
+    const navbar = document.getElementById('mainNavbar');
+    window.onscroll = () => {
+        if (window.scrollY > 100) {
+            navbar.classList.add('nav-scrolled');
+        } else {
+            navbar.classList.remove('nav-scrolled');
+        }
+    };
+    
+</script>
+<script>
+  const burger = document.getElementById('burger');
+  const navLinks = document.querySelector('.nav-links');
+
+  burger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+
+
+</body>
+</html>
